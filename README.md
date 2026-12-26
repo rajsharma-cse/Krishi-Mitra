@@ -1,47 +1,94 @@
-# 🌾 KrishiMitr (कृषि-मित्र) – Smart AI Agricultural Guidance Platform
 
-[![Vercel Deployment](https://img.shields.io/badge/Vercel-Deployed-success?style=for-the-badge&logo=vercel)](https://krishimitr-three.vercel.app/)
-[![Render Backend](https://img.shields.io/badge/Render-Backend_Live-blue?style=for-the-badge&logo=render)](https://krishimitr-backend.onrender.com)
-[![Python](https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python)](https://python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-Deep_Learning-EE4C2C?style=for-the-badge&logo=pytorch)](https://pytorch.org/)
-[![React 19](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)](https://react.dev/)
-[![Docker](https://img.shields.io/badge/Docker-Enabled-2496ED?style=for-the-badge&logo=docker)](https://www.docker.com/)
+# 🌾 KrishiMitr (कृषि-मित्र) – AI-Powered Agricultural Guidance Platform
 
-> **KrishiMitr** is an end-to-end, AI-powered agricultural advisory platform designed to empower farmers with real-time computer vision disease diagnosis, machine-learning-driven crop & soil recommendations, live weather forecasting, and bilingual (Hindi & English) accessibility.
+[![Vercel](https://img.shields.io/badge/Vercel-Deployed-success?style=for-the-badge&logo=vercel)](https://krishimitr-three.vercel.app/)
+[![Render](https://img.shields.io/badge/Render-Backend-blue?style=for-the-badge&logo=render)](https://krishimitr-backend.onrender.com)
+![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-🔗 **Live Application**: [https://krishimitr-three.vercel.app/](https://krishimitr-three.vercel.app/)  
-⚡ **Backend API**: [https://krishimitr-backend.onrender.com](https://krishimitr-backend.onrender.com)  
-📂 **GitHub Repository**: [https://github.com/ayushpandey3357/KRISHIMITR](https://github.com/ayushpandey3357/KRISHIMITR)
+## 📖 Overview
+
+**KrishiMitr** is an end-to-end AI-powered agricultural guidance platform designed to help farmers make informed decisions using Artificial Intelligence, Machine Learning, Deep Learning, and real-time weather data.
+
+The platform provides crop disease detection, intelligent crop recommendations, rainfall prediction, and a multilingual agricultural assistant through a responsive and user-friendly interface.
+
+Its primary objective is to bridge the gap between modern agricultural technology and Indian farmers.
+
+## 🔗 Project Links
+
+- **Live Application:** [KrishiMitr](https://krishimitr-three.vercel.app/)
+- **Backend API:** [FastAPI Backend](https://krishimitr-backend.onrender.com)
+- **GitHub Repository:** [Krishi-Mitra](https://github.com/rajsharma-cse/Krishi-Mitra)
 
 ---
 
-## 📸 Screenshots & UI Previews
+## 📸 Screenshots
 
-<div align="center">
-  <img src="images/Screenshot%202026-07-26%20022037.png" alt="KrishiMitr Landing Page" width="85%" />
-  <p><em>KrishiMitr Smart Agricultural Guidance Landing Page</em></p>
-</div>
+### Landing Page
 
-<br/>
+![Landing Page](images/Screenshot%202026-07-26%20022037.png)
 
-<div align="center">
-  <img src="images/Screenshot%202026-07-26%20022047.png" alt="Disease Detection" width="48%" />
-  <img src="images/Screenshot%202026-07-26%20022057.png" alt="Crop Recommendation" width="48%" />
-  <p><em>AI Disease Diagnosis (Left) & Smart NPK Crop Recommendation (Right)</em></p>
-</div>
+### AI Crop Disease Detection
+
+![Disease Detection](images/Screenshot%202026-07-26%20022047.png)
+
+### Smart Crop Recommendation
+
+![Crop Recommendation](images/Screenshot%202026-07-26%20022057.png)
 
 ---
 
 ## 🌟 Key Features
 
-- 🔬 **AI Crop Disease Diagnosis**: Upload plant leaf images to detect diseases (e.g., Yellow Rust, Rice Blast, Potato Late Blight) using a **PyTorch Deep Convolutional Neural Network (CNN)** combined with HSV spectrum color analysis, providing instant organic and chemical treatment remedies.
-- 🌱 **Smart Crop Recommendation Engine**: Input NPK soil parameters (Nitrogen, Phosphorus, Potassium), pH level, soil type, and season to receive AI-curated crop suggestions powered by **Scikit-Learn ML models**.
-- 🌧️ **Precipitation & Rain Risk Prediction**: Integration with Open-Meteo live weather data for real-time regional temperature, humidity, pressure, and predictive rainfall modeling.
-- 🤖 **AI Krishak Virtual Assistant**: Interactive multi-lingual farming assistant providing guidance on crop management, fertilizer dosage, irrigation schedules, and government schemes.
-- 🌐 **Bilingual Support (Hindi & English)**: Full multi-language interface tailored for Indian farmers with seamless language toggle across all dashboard pages.
-- ⚡ **Live Backend Health Monitor**: Dynamic client-side connection indicator in the navigation bar to monitor backend API availability and gracefully notify users during free-tier cold-starts.
-- 🐳 **Containerized Architecture**: Multi-container Docker & Docker Compose configuration for simplified local deployment and production readiness.
+### 🔬 AI-Powered Crop Disease Detection
+
+- Upload crop leaf images for disease identification.
+- Uses a PyTorch-based Convolutional Neural Network (CNN).
+- Utilizes HSV color analysis for image-based feature analysis.
+- Identifies various crop diseases, including Yellow Rust, Rice Blast, and Potato Late Blight.
+- Provides suggested organic and chemical treatment options.
+
+### 🌱 Smart Crop Recommendation
+
+- Recommends suitable crops based on soil and environmental conditions.
+- Analyzes Nitrogen, Phosphorus, and Potassium (NPK) values.
+- Considers soil pH, soil type, and agricultural season.
+- Uses Scikit-Learn machine learning models.
+
+### 🌧️ Rainfall Prediction
+
+- Predicts rainfall using machine learning.
+- Analyzes temperature, humidity, and atmospheric pressure.
+- Integrates real-time weather information using Open-Meteo API.
+- Helps farmers plan irrigation and agricultural activities.
+
+### 🤖 AI Agricultural Assistant – Krishak
+
+- Provides interactive agricultural guidance.
+- Supports queries related to crops, fertilizers, irrigation, and farming practices.
+- Supports Hindi and English languages.
+
+### 🌐 Bilingual Interface
+
+- Hindi and English language support.
+- Seamless language switching.
+- Accessible and farmer-friendly user interface.
+
+### ⚡ Backend Health Monitoring
+
+- Real-time backend connectivity indicator.
+- API and machine learning model health monitoring.
+- Handles backend cold-start delays.
+
+### 🐳 Docker Support
+
+- Containerized frontend and backend.
+- Docker Compose support.
+- Simplified development and deployment.
 
 ---
 
@@ -49,176 +96,397 @@
 
 ```mermaid
 graph TD
-    User([Farmer / User]) -->|Interacts with UI| ReactApp[React 19 + Vite Frontend]
-    ReactApp -->|REST API Requests| FastApi[FastAPI Backend Server]
-    
+    A[Farmer / User] --> B[React Frontend]
+    B -->|REST API| C[FastAPI Backend]
+
     subgraph Machine Learning Pipeline
-        FastApi -->|Image Classification| PyTorchCNN[PyTorch CNN Model - crop_disease_model.pt]
-        FastApi -->|Soil & NPK Inference| MarketModel[Scikit-Learn Market Model - market_model.joblib]
-        FastApi -->|Rainfall Modeling| RainModel[Scikit-Learn Rainfall Model - rainfall_model.joblib]
-    end
-    
-    subgraph External Data Sources
-        FastApi -->|HTTP Request| OpenMeteo[Open-Meteo Weather API]
+        C --> D[PyTorch CNN Model]
+        C --> E[Crop Recommendation Model]
+        C --> F[Rainfall Prediction Model]
     end
 
-    PyTorchCNN -->|Disease & Remedial Output| FastApi
-    MarketModel -->|Recommended Crop List| FastApi
-    RainModel -->|Precipitation Forecast| FastApi
-    OpenMeteo -->|Live Weather Data| FastApi
+    subgraph External Services
+        C --> G[Open-Meteo Weather API]
+    end
 
-    FastApi -->|JSON Response| ReactApp
+    D -->|Disease Prediction| C
+    E -->|Crop Recommendations| C
+    F -->|Rainfall Forecast| C
+    G -->|Live Weather Data| C
+
+    C -->|JSON Response| B
+    B --> H[Results Dashboard]
 ```
 
 ---
 
-## 💻 Tech Stack
+## 🧠 Machine Learning Workflow
 
-| Category | Technology | Usage |
-| :--- | :--- | :--- |
-| **Frontend Framework** | **React 19 + Vite 7** | High-performance Single Page Application (SPA) |
-| **Styling** | **Tailwind CSS v4** | Modern, responsive component styling & dark mode support |
-| **Routing** | **React Router v6** | Client-side routing with Vercel SPA redirects |
-| **Backend Framework** | **FastAPI + Uvicorn** | Asynchronous Python REST API server |
-| **Deep Learning** | **PyTorch (`torch`, `torchvision`)** | CNN image classification model for crop disease detection |
-| **Machine Learning** | **Scikit-Learn, Pandas, NumPy** | Feature extraction, rainfall prediction, crop recommendation |
-| **External APIs** | **Open-Meteo REST API** | Live weather coordinates and meteorology integration |
-| **Containerization** | **Docker & Docker Compose** | Containerized dev and production environments |
-| **Hosting & CI/CD** | **Vercel & Render** | Continuous deployment for frontend static app and backend web service |
+### Crop Disease Detection
+
+```mermaid
+flowchart LR
+    A[Image Upload] --> B[Image Preprocessing]
+    B --> C[CNN Inference]
+    C --> D[Disease Classification]
+    D --> E[Treatment Suggestions]
+```
+
+### Crop Recommendation
+
+```mermaid
+flowchart LR
+    A[NPK and Soil Data] --> B[Data Preprocessing]
+    B --> C[ML Model]
+    C --> D[Crop Prediction]
+    D --> E[Recommended Crops]
+```
+
+### Rainfall Prediction
+
+```mermaid
+flowchart LR
+    A[Weather Parameters] --> B[Feature Processing]
+    B --> C[Regression Model]
+    C --> D[Rainfall Prediction]
+    D --> E[Weather Advisory]
+```
+
+---
+
+## 💻 Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | React 19, Vite 7 |
+| Styling | Tailwind CSS v4 |
+| Routing | React Router |
+| Backend | Python, FastAPI, Uvicorn |
+| Deep Learning | PyTorch, Torchvision, CNN |
+| Machine Learning | Scikit-Learn |
+| Data Processing | Pandas, NumPy |
+| External API | Open-Meteo Weather API |
+| Containerization | Docker, Docker Compose |
+| Frontend Hosting | Vercel |
+| Backend Hosting | Render |
+| Version Control | Git, GitHub |
 
 ---
 
 ## 🔌 API Documentation
 
-| Endpoint | Method | Description | Request Payload / Query |
-| :--- | :---: | :--- | :--- |
-| `/health` | `GET` | Health check endpoint for API and ML model availability | None |
-| `/predict-disease` | `POST` | Predicts plant disease from uploaded image or sample ID | Form Data: `file` (Image) or `sampleId` (string) |
-| `/recommend-crop` | `POST` | Computes optimal crops based on NPK & soil parameters | Form Data: `nitrogen`, `phosphorus`, `potassium`, `ph`, `season`, `soilType` |
-| `/predict-rainfall` | `POST` | Evaluates rainfall probability and weather risk | Form Data: `region`, `season`, `temperature`, `humidity`, `pressure` |
-| `/weather` | `GET` | Fetches live meteorological data via Open-Meteo | Query Param: `region` (string) |
+| Endpoint | Method | Description |
+|---|---|---|
+| `/health` | GET | Checks backend and model availability |
+| `/predict-disease` | POST | Predicts crop disease from an image |
+| `/recommend-crop` | POST | Recommends crops based on soil parameters |
+| `/predict-rainfall` | POST | Predicts rainfall using weather parameters |
+| `/weather` | GET | Retrieves real-time weather information |
+
+### Request Parameters
+
+| Endpoint | Parameters |
+|---|---|
+| `/predict-disease` | file or sampleId |
+| `/recommend-crop` | nitrogen, phosphorus, potassium, ph, season, soilType |
+| `/predict-rainfall` | region, season, temperature, humidity, pressure |
+| `/weather` | region |
+
+FastAPI provides interactive API documentation at:
+
+```text
+http://localhost:8000/docs
+```
 
 ---
 
-## 🛠️ Project Directory Structure
+## 📂 Project Directory Structure
 
-```
-KrishiMitr/
+```text
+Krishi-Mitra/
+│
 ├── backend/
-│   ├── app.py                      # FastAPI core server & endpoint routes
-│   ├── Dockerfile                  # Production Docker container setup for backend
-│   ├── models/                     # Trained ML & PyTorch model checkpoints
-│   │   ├── crop_disease_model.pt
-│   │   ├── market_model.joblib
-│   │   └── rainfall_model.joblib
-│   ├── recommendation_data.py      # Crop catalog & scoring logic
-│   ├── weather_data.py             # Weather coordinates & region mappings
-│   ├── train_disease_model.py      # CNN disease model training pipeline
-│   ├── train_market_model.py       # Scikit-Learn crop recommendation trainer
-│   ├── train_rainfall_model.py     # Rainfall prediction trainer
-│   └── requirements.txt            # Python backend dependencies
+│   ├── app.py
+│   ├── Dockerfile
+│   ├── requirements.txt
+│   ├── recommendation_data.py
+│   ├── weather_data.py
+│   ├── train_disease_model.py
+│   ├── train_market_model.py
+│   ├── train_rainfall_model.py
+│   │
+│   └── models/
+│       ├── crop_disease_model.pt
+│       ├── market_model.joblib
+│       └── rainfall_model.joblib
+│
 ├── frontend/
 │   ├── src/
-│   │   ├── components/             # Navbar, Footer, Modals, Assistant (Krishak)
-│   │   ├── config/api.js           # Environment API configuration & base URL
-│   │   ├── context/                # Multi-language Context (Hindi / English)
-│   │   └── pages/                  # Landing, Dashboard, Disease, Weather, Recommendation
-│   ├── Dockerfile                  # Frontend Docker container configuration
-│   ├── package.json                # Frontend dependencies & scripts
-│   ├── vite.config.js              # Vite bundler configuration
-│   └── vercel.json                 # Vercel SPA routing rules
-├── images/                         # UI Screenshots & visual assets
-├── docker-compose.yml              # Local multi-container orchestration
-├── docker-compose.prod.yml         # Production multi-container setup
-├── render.yaml                     # Render Infrastructure-as-Code manifest
-├── vercel.json                     # Root Vercel build & route rules
-└── README.md                       # Project documentation
+│   │   ├── components/
+│   │   ├── config/
+│   │   │   └── api.js
+│   │   ├── context/
+│   │   └── pages/
+│   ├── Dockerfile
+│   ├── package.json
+│   ├── vite.config.js
+│   └── vercel.json
+│
+├── images/
+├── docker-compose.yml
+├── docker-compose.prod.yml
+├── render.yaml
+├── vercel.json
+├── .gitignore
+└── README.md
 ```
 
 ---
 
-## 🚦 Local Setup & Running
+## 🚀 Getting Started
 
 ### Prerequisites
-- **Node.js**: v18+
-- **Python**: v3.10+
-- **Docker & Docker Compose** (Optional for containerized setup)
 
----
+Ensure the following tools are installed:
 
-### Option A: Standard Local Setup
+- Python 3.11 or above
+- Node.js 20.19+ or 22.12+
+- npm
+- Git
+- Docker and Docker Compose (Optional)
 
-#### 1. Clone the Repository
+### 1. Clone the Repository
+
 ```bash
-git clone https://github.com/ayushpandey3357/KRISHIMITR.git
-cd KRISHIMITR
+git clone https://github.com/rajsharma-cse/Krishi-Mitra.git
+cd Krishi-Mitra
 ```
 
-#### 2. Set Up & Run Backend
-```bash
-# Install Python dependencies
-pip install -r backend/requirements.txt
+### 2. Backend Setup
 
-# Launch FastAPI development server (runs on http://localhost:8000)
+Create a Python virtual environment:
+
+```bash
+python -m venv venv
+```
+
+Activate the virtual environment on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+For Linux or macOS:
+
+```bash
+source venv/bin/activate
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r backend/requirements.txt
+```
+
+Start the FastAPI backend:
+
+```bash
 python -m backend.app
 ```
 
-#### 3. Set Up & Run Frontend
+Backend URL:
+
+```text
+http://localhost:8000
+```
+
+### 3. Frontend Setup
+
+Open a new terminal:
+
 ```bash
-# Navigate to frontend folder
 cd frontend
-
-# Install Node dependencies
 npm install
+```
 
-# Start Vite development server (runs on http://localhost:5173)
+Start the development server:
+
+```bash
 npm run dev
 ```
 
+Frontend URL:
+
+```text
+http://localhost:5173
+```
+
 ---
 
-### Option B: Docker Setup 🐳
+## 🐳 Run Using Docker
 
-Run the entire application (Frontend + Backend) using Docker Compose with a single command:
+Build and run the application using Docker Compose:
 
 ```bash
-docker-compose up --build
+docker compose up --build
 ```
-- **Frontend App**: `http://localhost:5173`
-- **FastAPI Backend API**: `http://localhost:8000`
+
+Stop the containers:
+
+```bash
+docker compose down
+```
+
+| Service | URL |
+|---|---|
+| Frontend | http://localhost:5173 |
+| Backend | http://localhost:8000 |
+| API Documentation | http://localhost:8000/docs |
 
 ---
 
-## ☁️ Deployment Guide
+## 🔐 Environment Variables
 
-### **Frontend Deployment (Vercel)**
-1. Connect the GitHub repository `ayushpandey3357/KRISHIMITR` to **Vercel**.
-2. Configure Environment Variable:
-   * `VITE_API_BASE_URL` = `https://krishimitr-backend.onrender.com`
-3. Vercel automatically detects `frontend/vercel.json` and builds the static React SPA.
+Create a `.env` file in the appropriate directory.
 
-### **Backend Deployment (Render)**
-1. Create a new **Web Service** on Render linked to the repository.
-2. Build Command: `pip install -r backend/requirements.txt`
-3. Start Command: `python -m backend.app`
-4. Set Environment Variable:
-   * `ALLOWED_ORIGINS` = `https://krishimitr-three.vercel.app`
+### Frontend
+
+```env
+VITE_API_BASE_URL=http://localhost:8000
+```
+
+### Backend
+
+```env
+ALLOWED_ORIGINS=http://localhost:5173
+```
+
+Never commit API keys, passwords, or sensitive environment variables to GitHub.
 
 ---
 
-## 👤 Author
+## ☁️ Deployment
 
-**Ayush Kumar Pandey**  
-🎓 B.Tech Computer Science & Engineering, BBDNIIT (Lucknow, India)  
-📧 Email: [ayushpandey1974@gmail.com](mailto:ayushpandey1974@gmail.com)  
-🔗 LinkedIn: [linkedin.com/in/ayushpandey3357](https://www.linkedin.com/in/ayushpandey3357)  
-📂 GitHub: [github.com/ayushpandey3357](https://github.com/ayushpandey3357)  
-🌐 Portfolio: [ayushpandey3357.github.io](https://ayushpandey3357.github.io/)
+### Frontend – Vercel
+
+1. Sign in to Vercel.
+2. Import the `rajsharma-cse/Krishi-Mitra` repository.
+3. Select the frontend directory.
+4. Configure the build command:
+
+```bash
+npm run build
+```
+
+5. Set the output directory to `dist`.
+6. Configure `VITE_API_BASE_URL` with the deployed backend URL.
+7. Deploy the application.
+
+### Backend – Render
+
+1. Sign in to Render.
+2. Create a new Web Service.
+3. Connect the GitHub repository.
+4. Configure the build command:
+
+```bash
+pip install -r backend/requirements.txt
+```
+
+5. Configure the start command:
+
+```bash
+python -m backend.app
+```
+
+6. Configure `ALLOWED_ORIGINS` with the deployed frontend URL.
+7. Deploy the backend.
+
+---
+
+## 🎯 Project Objectives
+
+- Improve agricultural decision-making using AI and ML.
+- Enable early detection of crop diseases.
+- Recommend suitable crops based on soil conditions.
+- Provide weather-based agricultural guidance.
+- Make agricultural technology accessible to Indian farmers.
+- Reduce the communication gap through bilingual support.
+
+---
+
+## 🔮 Future Enhancements
+
+- Integration with IoT-based soil monitoring sensors.
+- Voice-based agricultural assistant.
+- Regional language support.
+- Real-time market price prediction.
+- Satellite-based crop health monitoring.
+- Mobile application development.
+- Offline agricultural guidance.
+- Personalized farming recommendations.
+
+---
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+1. Fork the repository.
+2. Create a feature branch.
+
+```bash
+git checkout -b feature/new-feature
+```
+
+3. Commit your changes.
+
+```bash
+git commit -m "Added new feature"
+```
+
+4. Push your branch.
+
+```bash
+git push origin feature/new-feature
+```
+
+5. Open a Pull Request.
+
+---
+
+## 👨‍💻 Maintainer
+
+### Raj Sharma
+
+- 🎓 B.Tech – Computer Science & Engineering
+- 🏫 United University, Prayagraj, India
+- 💻 Java Developer | Backend Developer | AI/ML Enthusiast
+- 🔗 GitHub: [rajsharma-cse](https://github.com/rajsharma-cse)
+
+## 🙏 Acknowledgements
+
+- Ayush Kumar Pandey and original project contributors.
+- PyTorch and Scikit-Learn communities.
+- Open-Meteo for weather data.
+- Open-source agricultural datasets and research communities.
 
 ---
 
 ## 📜 License
 
-This project is open-source and available under the [MIT License](LICENSE).
-#   K r i s h i - M i t r a  
- 
+This project is available under the [MIT License](LICENSE), subject to the original license terms and copyright notices.
+
+## ⭐ Support
+
+If you find this project useful, consider giving it a star on GitHub!
+
+---
+
+<p align="center">
+  🌾 Empowering Farmers Through Artificial Intelligence 🌾
+</p>
+
+<p align="center">
+  Maintained by Raj Sharma
+</p>
