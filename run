@@ -1,0 +1,11 @@
+# Backend
+cd "C:\Users\Raj23\OneDrive\Desktop\KRISHIMITR-main\KRISHIMITR-main"
+py -3.11 -m backend.app
+
+# Frontend
+cd "C:\Users\Raj23\OneDrive\Desktop\KRISHIMITR-main\KRISHIMITR-main\frontend"
+npm.cmd run dev
+
+py -3.11 -m pip install -r backend\requirements.txt
+cd frontend
+npm.cmd install
